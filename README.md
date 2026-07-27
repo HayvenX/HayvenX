@@ -3,7 +3,7 @@
 I'm a Junior Web Developer, focused on building web applications and gaining hands-on experience. 
 
 ### 🚀 What I'm up to:
-- 💻 Building pet projects and participating in a startup.
+- 💻 Building pet projects and participating in a EdTech startup.
 - ⚛️ Working with **JavaScript** and **React**.
 - 🧠 Improving problem-solving skills on **LeetCode**.
 
