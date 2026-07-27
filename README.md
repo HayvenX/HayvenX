@@ -1,4 +1,4 @@
-# Hi there, I'm Petro 👋
+# Hey there, I'm Petro 👋
 
 I'm a Junior Web Developer, focused on building web applications and gaining hands-on experience. 
 
