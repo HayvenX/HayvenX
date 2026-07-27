@@ -19,3 +19,4 @@ I am actively seeking **part-time remote roles** (Web Development, IT Assistant)
 ### 📫 How to reach me:
 - **LinkedIn:** https://www.linkedin.com/in/petro-horodnii/
 - **Email:** pg766282@gmail.com
+- **Telegram:** t.me/HayvenX 
