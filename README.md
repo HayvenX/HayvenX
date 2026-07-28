@@ -8,7 +8,7 @@ I'm a Junior Web Developer, focused on building web applications and gaining han
 - 🧠 Improving problem-solving skills on **LeetCode**.
 
 ### 🛠️ Tech Stack & Skills:
-- **Languages & Frameworks:** JavaScript (ES6+), React, HTML5, CSS3, SCSS
+- **Languages & Frameworks:** JavaScript (ES6+), React, HTML5, CSS3 / SCSS
 - **Familiar with:** MySQL, REST APIs
 - **Tools:** Git, GitHub, VS Code
 - **Additional Skills:** AI-Assisted Workflow (Gemini, GitHub Copilot), English (Intermediate)
