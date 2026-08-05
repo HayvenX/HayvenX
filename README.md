@@ -3,9 +3,9 @@
 I'm a Junior Web Developer, focused on building web applications and gaining hands-on experience. 
 
 ### 🚀 What I'm up to:
-- 💻 Building pet projects and participating in an EdTech startup.
-- ⚛️ Working with **JavaScript** and **React**.
-- 🧠 Improving problem-solving skills on **LeetCode**.
+- 💻 Building pet projects and participating in an EdTech startup
+- ⚛️ Working with **JavaScript** and **React**
+- 🧠 Improving problem-solving skills on **LeetCode**
 
 ### 🛠️ Tech Stack & Skills:
 - **Languages & Frameworks:** JavaScript (ES6+), React, HTML5, CSS3 / SCSS
